@@ -8,16 +8,23 @@
     "start": "next start"
   },
   "dependencies": {
+    "@reduxjs/toolkit": "^2.9.2",
+    "clsx": "^2.1.1",
+    "konva": "^10.0.8",
+    "next": "16.0.0",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "next": "16.0.0"
+    "react-konva": "^19.2.0",
+    "react-redux": "^9.2.0",
+    "use-image": "^1.1.4",
+    "uuid": "^13.0.0"
   },
   "devDependencies": {
-    "typescript": "^5",
+    "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@tailwindcss/postcss": "^4",
-    "tailwindcss": "^4"
+    "tailwindcss": "^4",
+    "typescript": "^5"
   }
 }
